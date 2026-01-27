@@ -5,7 +5,6 @@ import StudentManager from "./StudentManager"
 import Home from "./Home"
 import Props from "./Props"
 
-// react-router-dom
 
 import { BrowserRouter , Routes , Route , Link } from "react-router-dom"
 function App() {
